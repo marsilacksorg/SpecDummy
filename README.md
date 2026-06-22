@@ -1,2 +1,2 @@
 # SpecDummy
-C# Authentication Supporter for completely free.
+C# Menu Authentication Supporter for completely free.
